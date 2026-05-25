@@ -147,6 +147,7 @@ main() {
     status) cmd_status ;;
     reindex) cmd_reindex ;;
     help|--help|-h) cmd_help ;;
+    --version|-v|version) echo "gni wrapper (use 'gni status' for backend version)"; exit 0 ;;
     *) _gitnexus "$cmd" "$@" ;;
   esac
 }
